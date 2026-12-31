@@ -1,0 +1,316 @@
+{
+  "name": "Mono Meow",
+  "description": "?",
+  "version": "1",
+  "authors": [
+    {
+      "name": "sykillia"
+    }
+  ],
+  "semanticColors": {
+    "BACKGROUND_ACCENT": [
+      "#D0D0D0"
+    ],
+    "BACKGROUND_BRAND": [
+      "#D0D0D0"
+    ],
+    "MENTION_FOREGROUND": [
+      "#D0D0D0"
+    ],
+    "TEXT_LINK": [
+      "#D0D0D0"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#D0D0D0"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#FFFFFF"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#A6A6A6"
+    ],
+    "CHANNEL_ICON": [
+      "#A6A6A6"
+    ],
+    "HEADER_SECONDARY": [
+      "#A6A6A6"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#A6A6A6"
+    ],
+    "REDESIGN_CHANNEL_CATEGORY_NAME_TEXT": [
+      "#A6A6A6"
+    ],
+    "TEXT_MUTED": [
+      "#A6A6A6"
+    ],
+    "ANDROID_NAVIGATION_SCRIM_BACKGROUND": [
+      "#080808"
+    ],
+    "CHAT_BACKGROUND": [
+      "#080808"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#080808"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "#080808"
+    ],
+    "BG_BASE_PRIMARY": [
+      "#080808"
+    ],
+    "HOME_BACKGROUND": [
+      "#080808"
+    ],
+    "STATUS_DANGER_TEXT": [
+      "#080808"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#141414"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#141414"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#141414"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#141414"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#141414"
+    ],
+    "BACKGROUND_SURFACE_RAISED": [
+      "#141414"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#141414"
+    ],
+    "BG_BASE_SECONDARY": [
+      "#141414"
+    ],
+    "BG_BASE_TERTIARY": [
+      "#141414"
+    ],
+    "BG_SURFACE_OVERLAY": [
+      "#141414"
+    ],
+    "BG_SURFACE_OVERLAY_TMP": [
+      "#141414"
+    ],
+    "BG_SURFACE_RAISED": [
+      "#141414"
+    ],
+    "CARD_PRIMARY_BG": [
+      "#141414"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#141414"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#141414"
+    ],
+    "EMBED_BACKGROUND": [
+      "#141414"
+    ],
+    "INPUT_BACKGROUND_DEFAULT": [
+      "#141414"
+    ],
+    "KEYBOARD": [
+      "#141414"
+    ],
+    "PANEL_BG": [
+      "#141414"
+    ],
+    "POLLS_NORMAL_FILL_HOVER": [
+      "#141414"
+    ],
+    "POLLS_NORMAL_IMAGE_BACKGROUND": [
+      "#141414"
+    ],
+    "REDESIGN_ACTIVITY_CARD_BACKGROUND": [
+      "#141414"
+    ],
+    "REDESIGN_ACTIVITY_CARD_BACKGROUND_PRESSED": [
+      "#141414"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_ALT_BACKGROUND": [
+      "#141414"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_BACKGROUND": [
+      "#141414"
+    ],
+    "REDESIGN_BUTTON_TERTIARY_BACKGROUND": [
+      "#141414"
+    ],
+    "REDESIGN_CHAT_INPUT_BACKGROUND": [
+      "#141414"
+    ],
+    "HEADER_PRIMARY": [
+      "#F2F2F2"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#F2F2F2"
+    ],
+    "INTERACTIVE_TEXT_DEFAULT": [
+      "#F2F2F2"
+    ],
+    "REDESIGN_CHANNEL_NAME_TEXT": [
+      "#F2F2F2"
+    ],
+    "TEXT_DEFAULT": [
+      "#F2F2F2"
+    ],
+    "TEXT_NORMAL": [
+      "#F2F2F2"
+    ],
+    "TEXT_PRIMARY": [
+      "#F2F2F2"
+    ],
+    "TEXT_STRONG": [
+      "#F2F2F2"
+    ],
+    "ANDROID_RIPPLE": [
+      "#5b2a82"
+    ],
+    "BACKGROUND_MENTIONED": [
+      "rgba(114,0,0,0.1)"
+    ],
+    "BACKGROUND_MENTIONED_HOVER": [
+      "rgba(170,0,0,0.1)"
+    ],
+    "BACKGROUND_MESSAGE_HOVER": [
+      "#FFFFFF0D"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#FFFFFF12"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#FFFFFF14"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#FFFFFF0F"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#FFFFFF1A"
+    ],
+    "BACKGROUND_MODIFIER_ACCEPT": [
+      "#43b58133"
+    ],
+    "BACKGROUND_MODIFIER_ACCEPT_HOVER": [
+      "#43b5814d"
+    ],
+    "BACKGROUND_MOD_MUTED": [
+      "#121214"
+    ],
+    "BG_BACKDROP": [
+      "#000000b2"
+    ],
+    "BORDER_FAINT": [
+      "#FFFFFF12"
+    ],
+    "BORDER_SUBTLE": [
+      "#FFFFFF1C"
+    ],
+    "BORDER_STRONG": [
+      "#FFFFFF26"
+    ],
+    "REDESIGN_BUTTON_DANGER_BACKGROUND": [
+      "#7f007b"
+    ],
+    "REDESIGN_BUTTON_SECONDARY_BORDER": [
+      "#FFFFFF1A"
+    ],
+    "SPOILER_HIDDEN_BACKGROUND": [
+      "#000000"
+    ],
+    "STATUS_DANGER": [
+      "#7f007b"
+    ],
+    "STATUS_DANGER_BACKGROUND": [
+      "#7f007b"
+    ],
+    "TEXT_SECONDARY": [
+      "#d79dff"
+    ]
+  },
+  "rawColors": {
+    "BRAND_200": "#D0D0D0",
+    "BRAND_260": "#D0D0D0",
+    "BRAND_300": "#D0D0D0",
+    "BRAND_330": "#D0D0D0",
+    "BRAND_345": "#D0D0D0",
+    "BRAND_360": "#D0D0D0",
+    "BRAND_400": "#D0D0D0",
+    "BRAND_430": "#D0D0D0",
+    "BRAND_460": "#D0D0D0",
+    "BRAND_500": "#D0D0D0",
+    "BRAND_530": "#D0D0D0",
+    "BRAND_600": "#D0D0D0",
+    "BRAND_630": "#D0D0D0",
+    "BRAND_660": "#D0D0D0",
+    "BRAND_700": "#D0D0D0",
+    "PLUM_3": "#D0D0D0",
+    "PLUM_15": "#D0D0D0",
+    "PRIMARY_300": "#D0D0D0",
+    "PRIMARY_360": "#D0D0D0",
+    "PRIMARY_500": "#D0D0D0",
+    "PRIMARY_530": "#D0D0D0",
+    "BRAND_560": "#FFFFFF",
+    "PRIMARY_400": "#FFFFFF",
+    "PLUM_9": "#A6A6A6",
+    "PLUM_10": "#A6A6A6",
+    "PLUM_11": "#A6A6A6",
+    "PLUM_13": "#A6A6A6",
+    "PRIMARY_730": "#A6A6A6",
+    "ROLE_DEFAULT": "#A6A6A6",
+    "WHITE_630": "#A6A6A6",
+    "PLUM_17": "#080808",
+    "PLUM_20": "#080808",
+    "PLUM_24": "#080808",
+    "PLUM_25": "#080808",
+    "PRIMARY_600": "#080808",
+    "PRIMARY_DARK_700": "#080808",
+    "PRIMARY_DARK_800": "#080808",
+    "PLUM_16": "#141414",
+    "PLUM_19": "#141414",
+    "PLUM_21": "#141414",
+    "PLUM_22": "#141414",
+    "PRIMARY_460": "#141414",
+    "PRIMARY_630": "#141414",
+    "PRIMARY_660": "#141414",
+    "PRIMARY_700": "#141414",
+    "PRIMARY_DARK_600": "#141414",
+    "PRIMARY_DARK_630": "#141414",
+    "PRIMARY_DARK_660": "#141414",
+    "BRAND_730": "#F2F2F2",
+    "PLUM_1": "#F2F2F2",
+    "PLUM_4": "#F2F2F2",
+    "PLUM_6": "#F2F2F2",
+    "PRIMARY_100": "#F2F2F2",
+    "PRIMARY_200": "#F2F2F2",
+    "PRIMARY_330": "#F2F2F2",
+    "PRIMARY_DARK_200": "#F2F2F2",
+    "WHITE_500": "#F2F2F2",
+    "BLACK_500": "#000000b2",
+    "PLUM_18": "#101012",
+    "PRIMARY_645": "#101012",
+    "PRIMARY_800": "#101012",
+    "GREEN_500": "#43b581",
+    "RED_500": "#7f007b",
+    "ORANGE_500": "#faa61a",
+    "YELLOW_500": "#faa61a"
+  },
+  "plus": {
+    "version": 0,
+    "customOverlays": true,
+    "iconpack": "solar"
+  },
+  "spec": 2,
+  "background": {
+    "url": "https://github.com/WindyWasHere/Background/raw/refs/heads/main/00e7059ccdbcd7ad4e59fbbcde6fb44b.jpg",
+    "alpha": 0.4,
+    "size": "cover",
+    "position": "center"
+  }
+}
